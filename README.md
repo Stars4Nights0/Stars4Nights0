@@ -3,7 +3,6 @@
 
 DNI: Proshipping, darkshipping, ex-friends, hate on others interests (depends on what it is), disrespecting others, racist, toxic shippers, preds and horny freaks.
 Other than that, feel free to int !!      
-I am a blaze kin so iwec or dni other kins/fictkins
 I WILL BLOCK/HIDE YOU IF YOU BREAK THESE BOUNDRIES !!!
 I am rlly friendly so please dont be shy to int!
 I dont mind what pronouns you use on me so feel free to call me wtv !
