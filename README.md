@@ -14,7 +14,8 @@ I do have a partner and I love him sm !!
                                                                
 
                                                                
-<img width="736" height="981" alt="AMY!!" src="https://github.com/user-attachments/assets/929d22a2-ac6e-49db-8127-680d69bdc367" />
+<img width="905" height="502" alt="Screenshot 2026-12-31 002910" src="https://github.com/user-attachments/assets/06e70719-facf-4746-be79-04473635257e" />
+
 
 
 
